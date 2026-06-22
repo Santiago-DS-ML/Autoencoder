@@ -142,7 +142,9 @@ The autoencoder successfully learned a compressed representation of cacao images
 
 ### Original vs Reconstructed Images
 
-![Reconstruction Results](images/reconstruction_results.png)
+![Reconstruction Results](results/encoder.png)
+![Reconstruction Results](results/autoencoder_64.png)
+![Reconstruction Results](results/autoencoder_2000.png)
 
 The reconstructed images preserve:
 
