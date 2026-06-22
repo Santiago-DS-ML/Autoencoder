@@ -141,9 +141,11 @@ Adam
 The autoencoder successfully learned a compressed representation of cacao images and was able to reconstruct the main visual characteristics of the inputs.
 
 ### Original vs Reconstructed Images
-
+**Latent_dim=1500**
 ![Reconstruction Results](results/encoder.png)
+**Latent_dim=64**
 ![Reconstruction Results](results/autoencoder_64.png)
+**Latent_dim=2000**
 ![Reconstruction Results](results/autoencoder_2000.png)
 
 The reconstructed images preserve:
